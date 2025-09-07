@@ -1,0 +1,42 @@
+        body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .title {
+            color: #9929EA;
+            font-weight: bolder;
+            margin-bottom: 20px;
+            box-shadow: 5px 5px 5px #9929EA;
+            font-size:35px;
+        }
+        .card {
+            width: 550px;
+            height: 350px;
+            background:pink;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 350px;
+        }
+        .winner {
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
