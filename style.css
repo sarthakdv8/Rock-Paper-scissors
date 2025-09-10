@@ -15,7 +15,7 @@
             margin-bottom: 20px;
             box-shadow: 10px 6px 6px rgb(97, 97, 97);
             font-size:35px;
-            margin-left: -150px;
+            
             border-radius:8px;
         }
         .card {
@@ -26,8 +26,8 @@
             grid-template-columns:80px 1fr 80px;
             text-align: center;
             background: white;
-            margin-bottom:200px;
-            margin-left: -150px;
+            margin-bottom: 15px;
+            
             
         }
         .winner {
@@ -77,4 +77,20 @@
         }
         .disab{
             cursor: not-allowed;
+        }
+        .refres{
+            border: 1px solid black;
+            padding:10px;
+            background:rgb(66, 123, 209);
+            font-weight: bold;
+            font-size: 20px;
+            border-radius: 7px;
+            cursor:pointer;
+        }
+        #buto:active{
+            transform: scale(0.94);
+        }
+        #buto:focus{
+            outline:none;
+            box-shadow: 0 0 0 1px #363636;
         }
