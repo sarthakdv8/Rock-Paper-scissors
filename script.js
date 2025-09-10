@@ -22,7 +22,7 @@ function roundplay(playerselection){
         (playerselection==='scissors' && computerselection==='paper')
     ){
         playerscore+=1;
-        winner = 'You win! ' + "<br><br>Player score: " + playerscore + "<br>Computer score: " + computerscore;
+        winner = 'You win! this round ' + "<br><br>Player score: " + playerscore + "<br>Computer score: " + computerscore;
         if (playerscore===5)
         {
             winner+= '<br><br>You won the game, Reload the page to Play again!';
@@ -36,7 +36,7 @@ function roundplay(playerselection){
         
     else{
         computerscore+=1;
-         winner ='You lose! '+ "<br><br>Player score: " + playerscore + "<br>Computer score: " + computerscore;
+         winner ='You lose! this round'+ "<br><br>Player score: " + playerscore + "<br>Computer score: " + computerscore;
         if(computerscore===5)
         {
             winner+='<br><br>Player lost the game, Reload the page to Play again!';

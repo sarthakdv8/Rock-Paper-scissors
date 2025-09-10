@@ -7,51 +7,74 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
+            background: #dadada;
         }
         .title {
-            color: #9929EA;
+            color: #002e91;
             font-weight: bolder;
             margin-bottom: 20px;
-            box-shadow: 5px 5px 5px #9929EA;
+            box-shadow: 10px 6px 6px rgb(97, 97, 97);
             font-size:35px;
+            margin-left: -150px;
+            border-radius:8px;
         }
         .card {
-            background:#FAEB92;
-            width: 500px;
-            height: 300px;
+            background:white;
+            width: 600px;
+            height: 380px;
             display: grid;
-            grid-template-columns:100px 1fr 100px;
+            grid-template-columns:80px 1fr 80px;
             text-align: center;
+            background: white;
+            margin-bottom:200px;
+            margin-left: -150px;
             
         }
         .winner {
             grid-column: 2;
             text-align: center;
-            font-weight: bold;
-            margin-top:80px;
+            font-weight: bolder;
+            font-family:"Fira Code", "Consolas", "Monaco", "Courier New", monospace;
+            font-size: 23px;
+            margin-top:120px;
+            color:  #3E7EFF;
         }
         .container{
             grid-column: 1;
-            text-align: left;
+            text-align: center;
             padding:6px;
             font-weight: bold;
+            font-size: 19px;
+            background:#285526;
            
         }
         .container_one{
             grid-column: 3;
-            text-align: right;
-            padding:6px;
+            text-align: center;
+            padding:10px;
             font-weight: bold;
+            font-size: 19px;
+            background: #4A2B70;
         }
         ul {
             list-style: none;
             padding: 0;
             display: flex;
             flex-direction: column;
-            gap: 20px;
+            gap: 40px;
         }
         button {
             font-size: 8px;
             cursor: pointer;
-            background:black;
+            box-shadow: 3px 8px 6px ;
+        }
+        #mybuto:active{
+            transform: scale(0.94);
+        }
+        #mybuto:focus{
+            outline:none;
+            box-shadow: 0 0 0 1px #363636;
+        }
+        .disab{
+            cursor: not-allowed;
         }

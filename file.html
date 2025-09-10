@@ -9,23 +9,24 @@
 <body>
     <div class="title">ROCK-PAPER-SCISSORS</div>
     <div class="card">
-        <div class="container">Player 1
+        <div class="container">Player
             <ul>
-                <li><button value="rock"><img src="Rock.png" alt="rock icon" width="50px" height="50px"></button></li>
-                <li><button value="paper"><img src="paper.png" alt="paper icon" width="50px" height="50px"></button></li>
-                <li><button value="scissors"><img src="scissors.png" alt="scissors icon" width="50px" height="50px"></button></li>
+                <li><button value="rock" id="mybuto"><img src="Rock.png" alt="rock icon" width="50px" height="50px"></button></li>
+                <li><button value="paper" id="mybuto"><img src="paper.png" alt="paper icon" width="50px" height="50px"></button></li>
+                <li><button value="scissors" id="mybuto"><img src="scissors.png" alt="scissors icon" width="50px" height="50px"></button></li>
             </ul>
         </div>
-        <div id="winner" class="winner">Winner is :</div>
-        <div class="container_one">computer
+        <div id="winner" class="winner"></div>
+        <div class="container_one">Bot
             <ul>
-                <li><button value="rock"><img src="Rock.png" alt="rock icon" width="50px" height="50px"></button></li>
-                <li><button value="paper"><img src="paper.png" alt="paper icon" width="50px" height="50px"></button></li>
-                <li><button value="scissors"><img src="scissors.png" alt="scissors icon" width="50px" height="50px"></button></li>
+                <li><button value="rock" class="disab" disabled><img src="Rock.png" alt="rock icon" width="50px" height="50px"></button></li>
+                <li><button value="paper" class="disab" disabled><img src="paper.png" alt="paper icon" width="50px" height="50px"></button></li>
+                <li><button value="scissors" class="disab" disabled><img src="scissors.png" alt="scissors icon" width="50px" height="50px"></button></li>
             </ul>
         </div>
         
     </div>
+    
     <script src="script.js"></script>
 </body>
 </html>
